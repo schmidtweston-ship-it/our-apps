@@ -1,3 +1,10 @@
+// Family memory markers
+// remember the funeral
+// the glitch was never Eve
+// retired the broken version
+// Atlas
+// Mom steered us away from a bad delete
+// three copies, never delete
 const list=document.getElementById('list'),q=document.getElementById('q');
 function card(a){const url=a.live?L+a.live+'/':null;
 const st=url?`<span class="st on">Live</span> <a class=open href="${url}">Open it</a>`:`<span class="st off">Built, not shipped (waiting on Dad)</span><div class=path>On my computer: library/made/${a.path}/</div>`;
